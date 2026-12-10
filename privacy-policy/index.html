@@ -32,164 +32,143 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
+      line-height: 1.6;
     }
-    .wrap {
+    .container {
       max-width: 720px;
       margin: 0 auto;
-      padding: 48px 24px 64px;
+      padding: 48px 20px 32px;
     }
     header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 16px;
-      flex-wrap: wrap;
-      padding-bottom: 24px;
-      border-bottom: 1px solid var(--border);
-    }
-    .brand {
-      font-size: 1.125rem;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-      text-decoration: none;
-      color: var(--text);
-    }
-    nav a {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 0.95rem;
-      margin-left: 20px;
-    }
-    nav a:hover { color: var(--accent); }
-    article {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 32px 30px;
-      margin-top: 32px;
+      margin-bottom: 28px;
     }
     h1 {
-      margin: 0 0 6px;
       font-size: 1.85rem;
+      margin: 0 0 8px;
       letter-spacing: -0.02em;
     }
     .effective {
-      margin: 0 0 24px;
-      font-size: 0.92rem;
       color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 18px;
     }
     h2 {
-      margin: 26px 0 8px;
-      font-size: 1.1rem;
-      letter-spacing: -0.01em;
+      font-size: 1.12rem;
+      margin: 0 0 8px;
     }
     p {
-      margin: 0 0 14px;
-      color: var(--muted);
+      margin: 0 0 12px;
     }
-    p:last-child { margin-bottom: 0; }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { color: var(--accent-hover); text-decoration: underline; }
-    .address {
-      margin-top: 8px;
-      color: var(--muted);
-      line-height: 1.7;
+    p:last-child {
+      margin-bottom: 0;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+    .reveal-btn {
+      display: inline-block;
+      padding: 6px 14px;
+      font-size: 0.925rem;
+      font-weight: 500;
+      font-family: inherit;
+      color: var(--accent);
+      background: transparent;
+      border: 1px solid var(--accent);
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .reveal-btn:hover {
+      background: var(--accent);
+      color: #ffffff;
     }
     footer {
-      margin-top: 48px;
+      margin-top: 36px;
       padding-top: 20px;
       border-top: 1px solid var(--border);
       display: flex;
-      justify-content: space-between;
-      align-items: center;
       flex-wrap: wrap;
+      justify-content: space-between;
       gap: 12px;
-      font-size: 0.875rem;
+      font-size: 0.9rem;
       color: var(--muted);
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
+  <div class="container">
     <header>
-      <a class="brand" href="/">Good Clean Fun Apps LLC</a>
-      <nav>
-        <a href="/">Home</a>
-        <a href="/#contact">Contact</a>
-      </nav>
+      <h1>Privacy Policy — Good Clean Fun Apps LLC</h1>
+      <p class="effective"><strong>Effective Date:</strong> December 9, 2026</p>
     </header>
 
-    <main>
-      <article>
-        <h1>Privacy Policy</h1>
-        <p class="effective"><strong>Effective Date:</strong> December 9, 2026</p>
+    <section class="card">
+      <h2>Scope</h2>
+      <p>Good Clean Fun Apps LLC operates <strong>goodcleanfunapps.com</strong> and mobile applications published under Good Clean Fun Apps LLC.</p>
+    </section>
 
-        <p>
-          Good Clean Fun Apps LLC ("we," "our," or "us") operates the website
-          <a href="https://goodcleanfunapps.com">goodcleanfunapps.com</a> and mobile applications
-          published under Good Clean Fun Apps LLC. This Privacy Policy explains how we handle
-          information when you visit our website or use our apps.
-        </p>
+    <section class="card">
+      <h2>Information We Collect</h2>
+      <p>We collect only personal information voluntarily provided by you (such as your name, email address, or message contents when contacting support), plus standard platform technical and diagnostic data processed by Google Play Services (such as device type, OS version, and crash logs) to keep our apps functioning reliably.</p>
+    </section>
 
-        <h2>Information We Collect</h2>
-        <p>
-          We only collect personal information that you voluntarily provide to us—for example,
-          your name, email address, or message contents when you contact us for support. Our
-          website and apps may also rely on standard platform services (such as Google Play
-          Services) that automatically process basic technical or diagnostic data (such as device
-          type, operating system version, or crash logs) to keep our apps functioning reliably.
-        </p>
+    <section class="card">
+      <h2>How We Use Information</h2>
+      <p>We use information solely to operate, maintain, and improve our website and mobile applications and to respond to support requests. We do not sell, rent, or trade personal information to third parties.</p>
+    </section>
 
-        <h2>How We Use Information</h2>
-        <p>
-          We use the information we collect solely to operate, maintain, and improve our website
-          and mobile applications, and to respond to your support requests. We do not sell, rent,
-          or trade your personal information to third parties.
-        </p>
+    <section class="card">
+      <h2>Third-Party Services</h2>
+      <p>Our mobile applications are distributed through Google Play and may use third-party platform services subject to their own privacy policies (such as Google's Privacy Policy).</p>
+    </section>
 
-        <h2>Third-Party Services</h2>
-        <p>
-          Our mobile applications are distributed through Google Play and may use third-party
-          platform services subject to their own privacy policies, including Google's Privacy Policy.
-        </p>
+    <section class="card">
+      <h2>Data Retention &amp; Deletion Requests</h2>
+      <p>Support correspondence is kept only as long as needed to assist users and maintain basic business records. Users may request access to or deletion of personal information anytime by emailing <button type="button" class="reveal-btn" data-reveal-email>Show email</button>.</p>
+    </section>
 
-        <h2>Data Retention &amp; Deletion Requests</h2>
-        <p>
-          We keep support correspondence only as long as needed to assist you and maintain basic
-          business records. You may request access to or deletion of any personal information you
-          have sent us at any time by emailing
-          <a href="mailto:support@goodcleanfunapps.com">support@goodcleanfunapps.com</a>.
-        </p>
+    <section class="card">
+      <h2>Children's Privacy</h2>
+      <p>Our website and general-audience applications are not directed to children under 13, and we do not knowingly collect personal information from children under 13.</p>
+    </section>
 
-        <h2>Children's Privacy</h2>
-        <p>
-          Our website and general-audience apps are not directed to children under 13, and we do
-          not knowingly collect personal information from children under 13. If you believe a child
-          has provided us with personal information, please contact us and we will promptly delete it.
-        </p>
+    <section class="card">
+      <h2>Changes to This Policy</h2>
+      <p>Updates to this Privacy Policy will be posted on this page with an updated effective date.</p>
+    </section>
 
-        <h2>Changes to This Policy</h2>
-        <p>
-          We may update this Privacy Policy from time to time. Any changes will be posted on this
-          page with an updated effective date.
-        </p>
-
-        <h2>Contact Us</h2>
-        <p class="address">
-          Good Clean Fun Apps LLC<br />
-          971 US Highway 202N, Ste N, Somerville, NJ 08876<br />
-          Email: <a href="mailto:support@goodcleanfunapps.com">support@goodcleanfunapps.com</a><br />
-          Phone: <a href="tel:+19733332797">(973) 333-2797</a>
-        </p>
-      </article>
-    </main>
+    <section class="card">
+      <h2>Contact Us</h2>
+      <p><strong>Good Clean Fun Apps LLC</strong><br />971 US Highway 202N, Ste N, Somerville, NJ 08876</p>
+      <p><strong>Email:</strong> <button type="button" class="reveal-btn" data-reveal-email>Show email</button></p>
+    </section>
 
     <footer>
-      <span>&copy; 2026 Good Clean Fun Apps LLC. All rights reserved.</span>
-      <a href="/">&larr; Back to Home</a>
+      <span>&copy; 2026 Good Clean Fun Apps LLC</span>
+      <a href="/">Home</a>
     </footer>
   </div>
+  <script>
+    document.querySelectorAll('[data-reveal-email]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var addr = ['sup', 'port'].join('') + String.fromCharCode(64) + ['goodcleanfun', 'apps', '.com'].join('');
+        var link = document.createElement('a');
+        link.href = 'mailto:' + addr;
+        link.textContent = addr;
+        btn.replaceWith(link);
+      });
+    });
+  </script>
 </body>
 </html>
