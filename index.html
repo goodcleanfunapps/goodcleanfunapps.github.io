@@ -33,136 +33,112 @@
       background: var(--bg);
       color: var(--text);
       line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
     }
-    .wrap {
+    .container {
       max-width: 720px;
       margin: 0 auto;
-      padding: 48px 24px 64px;
+      padding: 48px 20px 32px;
     }
     header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 16px;
-      flex-wrap: wrap;
-      padding-bottom: 24px;
-      border-bottom: 1px solid var(--border);
-    }
-    .brand {
-      font-size: 1.125rem;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-      text-decoration: none;
-      color: var(--text);
-    }
-    nav a {
-      color: var(--muted);
-      text-decoration: none;
-      font-size: 0.95rem;
-      margin-left: 20px;
-    }
-    nav a:hover { color: var(--accent); }
-    .hero {
-      padding: 48px 0 36px;
+      margin-bottom: 32px;
     }
     h1 {
-      margin: 0 0 14px;
-      font-size: clamp(1.9rem, 4vw, 2.5rem);
-      line-height: 1.18;
-      letter-spacing: -0.025em;
+      font-size: 2rem;
+      margin: 0 0 12px;
+      letter-spacing: -0.02em;
     }
-    .lead {
-      margin: 0;
-      font-size: 1.1rem;
+    .tagline {
+      font-size: 1.125rem;
       color: var(--muted);
-      max-width: 58ch;
+      margin: 0;
     }
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 12px;
-      padding: 24px 26px;
-      margin-top: 24px;
+      padding: 24px;
+      margin-bottom: 20px;
     }
     h2 {
-      margin: 0 0 10px;
       font-size: 1.15rem;
-      letter-spacing: -0.01em;
+      margin: 0 0 10px;
     }
-    p { margin: 0 0 12px; color: var(--muted); }
-    p:last-child { margin-bottom: 0; }
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { color: var(--accent-hover); text-decoration: underline; }
-    .contact-list {
-      list-style: none;
-      padding: 0;
-      margin: 8px 0 0;
+    p {
+      margin: 0 0 12px;
     }
-    .contact-list li {
-      padding: 4px 0;
-      color: var(--muted);
+    p:last-child {
+      margin-bottom: 0;
     }
-    .contact-list strong {
-      color: var(--text);
-      font-weight: 600;
-      margin-right: 6px;
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      color: var(--accent-hover);
+      text-decoration: underline;
+    }
+    .reveal-btn {
+      display: inline-block;
+      padding: 6px 14px;
+      font-size: 0.925rem;
+      font-weight: 500;
+      font-family: inherit;
+      color: var(--accent);
+      background: transparent;
+      border: 1px solid var(--accent);
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .reveal-btn:hover {
+      background: var(--accent);
+      color: #ffffff;
     }
     footer {
-      margin-top: 56px;
+      margin-top: 36px;
       padding-top: 20px;
       border-top: 1px solid var(--border);
       display: flex;
-      justify-content: space-between;
-      align-items: center;
       flex-wrap: wrap;
+      justify-content: space-between;
       gap: 12px;
-      font-size: 0.875rem;
+      font-size: 0.9rem;
       color: var(--muted);
     }
   </style>
 </head>
 <body>
-  <div class="wrap">
+  <div class="container">
     <header>
-      <a class="brand" href="/">Good Clean Fun Apps LLC</a>
-      <nav>
-        <a href="#apps">Apps</a>
-        <a href="#contact">Contact</a>
-        <a href="/privacy-policy/">Privacy Policy</a>
-      </nav>
+      <h1>Good Clean Fun Apps LLC</h1>
+      <p class="tagline">Independent mobile app studio building clean, thoughtfully crafted Android applications.</p>
     </header>
 
-    <main>
-      <section class="hero">
-        <h1>Clean, thoughtfully crafted mobile apps.</h1>
-        <p class="lead">
-          Good Clean Fun Apps LLC is an independent software studio focused on building simple, reliable, and enjoyable applications for Android.
-        </p>
-      </section>
+    <section class="card">
+      <h2>Apps</h2>
+      <p>Our apps are coming soon to Google Play.</p>
+    </section>
 
-      <section id="apps" class="card">
-        <h2>Apps</h2>
-        <p>
-          Our first releases are currently in development and coming soon to Google Play. Check back here for launch updates and support documentation.
-        </p>
-      </section>
-
-      <section id="contact" class="card">
-        <h2>Contact &amp; Support</h2>
-        <p>Questions, feedback, or support requests? Reach out anytime:</p>
-        <ul class="contact-list">
-          <li><strong>Email:</strong> <a href="mailto:support@goodcleanfunapps.com">support@goodcleanfunapps.com</a></li>
-          <li><strong>Phone:</strong> <a href="tel:+19733332797">(973) 333-2797</a></li>
-          <li><strong>Mailing Address:</strong> 971 US Highway 202N, Ste N, Somerville, NJ 08876</li>
-        </ul>
-      </section>
-    </main>
+    <section class="card">
+      <h2>Contact</h2>
+      <p><strong>Email:</strong> <button type="button" class="reveal-btn" data-reveal-email>Show email</button></p>
+      <p><strong>Mailing Address:</strong> 971 US Highway 202N, Ste N, Somerville, NJ 08876</p>
+    </section>
 
     <footer>
-      <span>&copy; 2026 Good Clean Fun Apps LLC. All rights reserved.</span>
+      <span>&copy; 2026 Good Clean Fun Apps LLC</span>
       <a href="/privacy-policy/">Privacy Policy</a>
     </footer>
   </div>
+  <script>
+    document.querySelectorAll('[data-reveal-email]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var addr = ['sup', 'port'].join('') + String.fromCharCode(64) + ['goodcleanfun', 'apps', '.com'].join('');
+        var link = document.createElement('a');
+        link.href = 'mailto:' + addr;
+        link.textContent = addr;
+        btn.replaceWith(link);
+      });
+    });
+  </script>
 </body>
 </html>
